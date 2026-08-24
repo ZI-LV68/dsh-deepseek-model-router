@@ -6,7 +6,7 @@
 # The row `config` overrides the plugin defaults (see lib/index.js).
 - insert:
     - id: tool-model-router
-      name: 'dsh-model-router'
+      name: 'dsh-deepseek-model-router'
       config:
         provider: deepseek-official
         fastModel: deepseek-v4-flash
