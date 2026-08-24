@@ -1,0 +1,5 @@
+# Local artifacts that must never enter the repository
+node_modules/
+*.tgz
+.npm-cache/
+*.log

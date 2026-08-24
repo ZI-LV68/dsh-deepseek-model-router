@@ -1,0 +1,17 @@
+# dsh bundle patch: inserts this plugin into a profile's layer stack.
+# Active whenever the package is installed into a profile as a bundle
+# (package.json declares `dsh.bundle.patch`), so the model router and the
+# switch_model tool activate for every session of that profile.
+#
+# The row `config` overrides the plugin defaults (see lib/index.js).
+- insert:
+    - id: tool-model-router
+      name: 'dsh-model-router'
+      config:
+        provider: deepseek-official
+        fastModel: deepseek-v4-flash
+        proModel: deepseek-v4-pro
+        visionModel: deepseek-v4-flash-vision-exp
+        complexityThreshold: 2
+        toolName: switch_model
+        enabled: true

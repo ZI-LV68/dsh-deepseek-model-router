@@ -1,0 +1,42 @@
+{
+  "name": "dsh-deepseek-model-router",
+  "version": "0.1.0",
+  "description": "Auto-switch DeepSeek models for DeepSeek Harness: routes every model request to the vision model when images are present, to the pro model for complex tasks, and to the fast model otherwise; includes a switch_model tool for manual per-session overrides.",
+  "type": "module",
+  "main": "lib/index.js",
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "README.zh.md",
+    "docs"
+  ],
+  "license": "MIT",
+  "keywords": [
+    "deepseek",
+    "harness",
+    "dsh",
+    "dsh-plugin",
+    "model",
+    "router",
+    "auto-switch",
+    "routing",
+    "llm",
+    "vision"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ZI-LV68/dsh-deepseek-model-router"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^4.0.1"
+  }
+}
